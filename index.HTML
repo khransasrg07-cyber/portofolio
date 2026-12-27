@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Profile | Sistem Informasi</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Eksternal -->
+    <link rel="stylesheet" href="2. style.css">
+
+    <!-- CSS Internal -->
+    <style>
+        header {
+            background: var(--soft-blue);
+            padding: 1rem 0;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+            padding: 4rem 0;
+            flex-wrap: wrap;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            color: var(--navy);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+        }
+
+        footer {
+            background: var(--navy);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <nav class="navbar wadah">
+        <h2 class="logo">My Profile.</h2>
+
+        <div class="menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#goals">Goals</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<!-- HOME -->
+<main>
+
+<section class="hero wadah" id="home">
+
+    <div class="hero-text">
+        <span class="sapaan">HELLO, WELCOME TO MY WEBSITE!</span>
+
+        <h1>Hi, I'm <br>
+            <span class="nama">KHAIRUNNISA SIREGAR</span>
+        </h1>
+
+        <h3>Information Systems Student</h3>
+
+        <p>
+            Selamat datang di website pribadi saya.
+            Di sini kamu bisa mengenal lebih dekat tentang
+            diri saya, pendidikan, minat, dan impian saya.
+        </p>
+
+        <a href="#about" class="tombol">About Me →</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="foto cic.JPEG" alt="Foto Profil Mahasiswa">
+    </div>
+
+</section>
+
+<!-- ABOUT ME -->
+<section class="bagian wadah" id="about">
+
+    <div class="judul">
+        <span>GET TO KNOW ME</span>
+        <h2>About Me</h2>
+        <p>Sedikit cerita tentang diri saya.</p>
+    </div>
+
+    <div class="kartu">
+        <div class="data">
+            <p><b>Nama Lengkap</b></p>
+            <p>KHAIRUNNISA SIREGAR</p>
+        </div>
+
+        <div class="data">
+            <p><b>Nama Panggilan</b></p>
+            <p>NISA</p>
+        </div>
+
+        <div class="data">
+            <p><b>Program Studi</b></p>
+            <p>Sistem Informasi</p>
+        </div>
+
+        <div class="data">
+            <p><b>Asal Daerah</b></p>
+            <p>SIMPANG EMPAT/PASAMAN BARAT, SUMATRA BARAT</p>
+        </div>
+
+        <div class="data">
+            <p><b>Tempat Tinggal</b></p>
+            <p>SIMPANG EMPAT RIMBOBIUANG, PASAMAN BARAT, SUMATRA BARAT</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section class="bagian wadah" id="education">
+
+    <div class="judul">
+        <span>MY EDUCATION</span>
+        <h2>Education</h2>
+        <p>Perjalanan pendidikan saya.</p>
+    </div>
+
+    <div class="grid">
+
+        <article class="kartu">
+            <div class="ikon">🎓</div>
+            <h3>Pendidikan Sebelumnya</h3>
+            <p>
+                Saya merupakan lulusan dari
+                SMAN 2 PASAMAN.
+            </p>
+        </article>
+
+        <article class="kartu">
+            <div class="ikon">💻</div>
+            <h3>Perguruan Tinggi</h3>
+            <p>
+                Saat ini saya sedang menempuh pendidikan dengan prodi sistem informasi di ITS KHATULISTIWA.
+            </p>
+        </article>
+
+        <article class="kartu">
+            <div class="ikon">📚</div>
+            <h3>Alasan Memilih SI</h3>
+            <p>
+                Saya tertarik mempelajari teknologi,
+                pengolahan data, dan bagaimana
+                sistem informasi membantu pekerjaan.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- INTERESTS -->
+<section class="bagian wadah" id="interests">
+
+    <div class="judul">
+        <span>WHAT I LOVE</span>
+        <h2>My Interests</h2>
+        <p>Hal-hal yang saya sukai dan minati.</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="kartu interest">
+            <div class="ikon">🎧</div>
+            <h3>Mendengarkan Musik</h3>
+            <p>Menikmati musik saat waktu luang atau juga saat megerjakan tugas.</p>
+        </div>
+
+        <div class="kartu interest">
+            <div class="ikon">📖</div>
+            <h3>Membaca</h3>
+            <p>Menambah pengetahuan melalui bacaan.</p>
+        </div>
+
+        <div class="kartu interest">
+            <div class="ikon">💡</div>
+            <h3>Teknologi</h3>
+            <p>Tertarik mempelajari hal baru tentang teknologi.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GOALS -->
+<section class="bagian wadah" id="goals">
+
+    <div class="judul">
+        <span>MY FUTURE</span>
+        <h2>My Goals</h2>
+        <p>Harapan dan rencana saya ke depannya.</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="kartu">
+            <div class="ikon">⭐</div>
+            <h3>Target Kuliah</h3>
+            <p>
+                Mendapatkan hasil akademik yang baik,
+                meningkatkan kemampuan, dan lulus tepat waktu.
+            </p>
+        </div>
+
+        <div class="kartu">
+            <div class="ikon">🚀</div>
+            <h3>Cita-cita</h3>
+            <p>
+                Menjadi seseorang yang memiliki
+                kemampuan di bidang teknologi informasi
+                dan dapat bermanfaat bagi banyak orang.
+            </p>
+        </div>
+
+        <div class="kartu">
+            <div class="ikon">🌷</div>
+            <h3>Prinsip Hidup</h3>
+            <p>
+                Terus belajar, berusaha, dan tidak
+                mudah menyerah dalam mencapai tujuan.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="quote">
+        "Small steps every day lead to big achievements."
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="bagian wadah" id="contact">
+
+    <div class="judul">
+        <span>LET'S CONNECT</span>
+        <h2>Contact Me</h2>
+        <p>Terima kasih sudah mengunjungi website saya.</p>
+    </div>
+
+    <div class="kartu kontak">
+        <p>📧 Email: kransa.srg07@gmail.com</p>
+        <p>📱 WhatsApp: 08979911758</p>
+        <p>📷 Instagram: @khransa__</p>
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 My Personal Profile</p>
+    <p>Designed with ♡ by KHAIRUNNISA</p>
+    <p>Information Systems Student</p>
+</footer>
+
+</body>
+</html>
